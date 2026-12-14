@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Fantasy Liga Super",
+    "slug": "fantasy-liga-super",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#081b16"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#081b16"
+      }
+    }
+  }
+}
